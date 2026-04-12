@@ -21,26 +21,27 @@
 
         <TextView
             android:id="@+id/tvTitle"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
-            android:text="Mis tareas"
-            android:textSize="24sp"
-            android:textStyle="bold" />
+            android:layout_marginBottom="24dp"
+            android:text="@string/title_my_tasks"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:gravity="center" />
 
         <EditText
             android:id="@+id/etTask"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Escribir tarea"
+            android:hint="@string/hint_write_task"
             android:inputType="text"
             android:layout_marginBottom="12dp" />
 
         <Button
             android:id="@+id/btnAdd"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Agregar" />
+            android:text="@string/btn_add" />
 
         <ScrollView
             android:layout_width="match_parent"

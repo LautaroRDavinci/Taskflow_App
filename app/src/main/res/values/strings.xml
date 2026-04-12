@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">TaskFlow App</string>
+    <string name="title_my_tasks">Mis tareas</string>
+    <string name="hint_write_task">Escribir tarea</string>
+    <string name="btn_add">Agregar</string>
+    <string name="toast_empty_task">Ingrese una tarea</string>
+    <string name="toast_task_added">Tarea agregada</string>
+    <string name="dialog_reactivate_message">¿Seguro que querés reactivar la tarea?</string>
+    <string name="dialog_yes">Sí</string>
+    <string name="dialog_no">No</string>
 </resources>
